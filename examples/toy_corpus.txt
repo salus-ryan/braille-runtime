@@ -1,0 +1,13 @@
+hello world
+the quick brown fox jumps over the lazy dog
+machine learning is fascinating
+artificial intelligence transforms society
+data science requires statistics and programming
+neural networks learn patterns from data
+transformers revolutionized natural language processing
+attention mechanisms focus on relevant information
+embeddings represent words as vectors
+tokenization converts text to numbers
+training optimizes model parameters
+generation produces new text
+evaluation measures model performance
